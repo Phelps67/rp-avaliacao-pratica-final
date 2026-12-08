@@ -121,3 +121,41 @@ h1 {
     text-decoration: none;
 }
 
+/* AQUI COMECA A SEGUNDA SECTION */                                                                       
+
+#programacao {
+    padding-left: 50px;
+    background-color: #F4F6F9;
+    height: 30rem;
+}
+
+h2 {
+    padding-top: 50px;
+    display: flex;
+    max-width: 1100px;
+    font-size: 30px;
+    color: #102A43;
+}
+
+#descript2 {
+    padding-top: 12px;
+    font-size: 15px;
+    color: #475569;
+}
+
+/* AQUI COMEÇA OS CARDS */
+
+#divdasdiv {
+    display: flex;
+    padding-top: 2rem;
+    gap: 20px;
+}
+
+.divsdocard {
+    background-color: white;
+    width: 340px;
+    border: 1px #DCE3EA;
+    border-radius: 10px;
+    gap: 20px;
+    
+}
