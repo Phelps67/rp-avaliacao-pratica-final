@@ -1,0 +1,40 @@
+* {
+    box-sizing: border-box;
+    max-width: 1100px;
+    margin: 0;
+    padding-left: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #102A43;
+    height: 5rem;
+    display: flex;
+}
+
+#nomeinicial {
+    color: white;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    padding-left: 3rem;
+}
+
+#nav1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkinicial {
+    color: white;
+    font-size: 1rem;
+    padding-left: 2rem;
+    text-decoration: none;
+
+}
+
+#link1 {
+    padding-left: 300px;
+}
